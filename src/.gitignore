@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Database / Docker volumes
+*.db
+*.sqlite
+postgres-data/
+neo4j-data/
+
+# Environment variables
+.env
+

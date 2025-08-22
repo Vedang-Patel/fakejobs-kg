@@ -1,0 +1,5 @@
+httpx
+SQLAlchemy
+psycopg[binary]
+python-dotenv
+neo4j
